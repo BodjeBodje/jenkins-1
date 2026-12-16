@@ -7,5 +7,10 @@ pipeline {
                 echo 'Hello World'
             }
         }
+        stage('Hello from AMADOU') {
+            steps {
+                echo 'Hello World'
+            }
+        }
     }
 }
