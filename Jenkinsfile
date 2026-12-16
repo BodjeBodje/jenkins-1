@@ -9,7 +9,12 @@ pipeline {
         }
         stage('Hello from AMADOU') {
             steps {
-                echo 'Hello World'
+                echo 'Hello AMADOU'
+            }
+        }
+        stage('Hello from AMADOU') {
+            steps {
+                echo 'Hello DIALLO'
             }
         }
     }
