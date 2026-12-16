@@ -12,7 +12,7 @@ pipeline {
                 echo 'Hello AMADOU'
             }
         }
-        stage('Hello from AMADOU') {
+        stage('Hello from DIALLO') {
             steps {
                 echo 'Hello DIALLO'
             }
